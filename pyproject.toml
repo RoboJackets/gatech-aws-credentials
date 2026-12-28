@@ -9,7 +9,7 @@ repository = "https://github.com/RoboJackets/gatech-aws-credentials"
 [tool.poetry.dependencies]
 python = "^3.11"
 requests = "2.33.1"
-boto3 = "1.43.126"
+boto3 = "1.45.8"
 beautifulsoup4 = "4.15.0"
 keyring = "25.4.1"
 
